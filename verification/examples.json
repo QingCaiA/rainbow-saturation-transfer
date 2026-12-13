@@ -1,0 +1,148 @@
+{
+  "examples": [
+    {
+      "order": 11,
+      "edges": 18,
+      "feedback": 0,
+      "obstruction": {
+        "test": "three P3",
+        "a": 0,
+        "z": 1,
+        "paths": [
+          [
+            5,
+            2,
+            6
+          ],
+          [
+            7,
+            3,
+            8
+          ],
+          [
+            9,
+            4,
+            10
+          ]
+        ]
+      },
+      "bound": "Theta(k^(5/4))"
+    },
+    {
+      "order": 12,
+      "edges": 20,
+      "feedback": 0,
+      "obstruction": {
+        "test": "two P5",
+        "a": 0,
+        "z": 1,
+        "paths": [
+          [
+            8,
+            4,
+            2,
+            5,
+            9
+          ],
+          [
+            10,
+            6,
+            3,
+            7,
+            11
+          ]
+        ]
+      },
+      "bound": "Theta(k^(5/4))"
+    },
+    {
+      "order": 22,
+      "edges": 38,
+      "feedback": 0,
+      "obstruction": {
+        "test": "heavy adjacency",
+        "a": 0,
+        "connectors": [
+          2,
+          1,
+          3
+        ],
+        "witnesses": [
+          [
+            [
+              11,
+              10,
+              12
+            ],
+            [
+              14,
+              13,
+              15
+            ]
+          ],
+          [
+            [
+              5,
+              4,
+              6
+            ],
+            [
+              8,
+              7,
+              9
+            ]
+          ],
+          [
+            [
+              17,
+              16,
+              18
+            ],
+            [
+              20,
+              19,
+              21
+            ]
+          ]
+        ]
+      },
+      "bound": "Theta(k^(5/4))"
+    },
+    {
+      "order": 11,
+      "edges": 19,
+      "feedback": 0,
+      "obstruction": null,
+      "bound": "undecided by this test"
+    },
+    {
+      "order": 8,
+      "edges": 12,
+      "feedback": 0,
+      "obstruction": null,
+      "bound": "undecided by this test"
+    }
+  ],
+  "extension_counts_by_base_size": [
+    [
+      4,
+      6
+    ],
+    [
+      5,
+      24
+    ],
+    [
+      6,
+      120
+    ],
+    [
+      7,
+      720
+    ],
+    [
+      8,
+      5040
+    ]
+  ]
+}
